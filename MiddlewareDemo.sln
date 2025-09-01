@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MiddlewareDemo", "MiddlewareDemo\MiddlewareDemo.csproj", "{89EEB332-413E-4A27-8974-5714FA190379}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{89EEB332-413E-4A27-8974-5714FA190379}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89EEB332-413E-4A27-8974-5714FA190379}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89EEB332-413E-4A27-8974-5714FA190379}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89EEB332-413E-4A27-8974-5714FA190379}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A54727F9-2CAB-4E13-8D9D-2CF3F5D95EC0}
+	EndGlobalSection
+EndGlobal
